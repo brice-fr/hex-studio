@@ -1409,9 +1409,12 @@
     min-width: 0;
   }
 
-  /* ── Side panel ── */
+  /* ── Side panel ──
+     310px so the segment table still shows the size column whole once the
+     scrollbar has taken its width, down to the widest value fmtSize can
+     produce ("1023.99 MiB"). At 280px the tail of the column was lost. */
   .side-panel {
-    width: 280px;
+    width: 310px;
     flex-shrink: 0;
     display: flex;
     flex-direction: column;

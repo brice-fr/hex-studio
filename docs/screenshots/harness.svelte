@@ -209,7 +209,7 @@
   .content-area { flex: 1; display: flex; overflow: hidden; min-height: 0; }
   .viewer-area { flex: 1; overflow: hidden; min-width: 0; }
   .side-panel {
-    width: 280px; flex-shrink: 0; display: flex; flex-direction: column;
+    width: 310px; flex-shrink: 0; display: flex; flex-direction: column;
     border-left: 1px solid var(--c-hover); overflow: hidden; background: var(--c-bg);
   }
   .side-section { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }

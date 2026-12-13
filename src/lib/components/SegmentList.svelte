@@ -169,11 +169,21 @@
     font-size: 12px;
   }
 
+  /* Styling the scrollbar also takes it out of macOS's overlay mode, where it
+     is painted on top of the content and hides the tail of the size column.
+     8px matches the hex view and the diff view, so every scrollbar in the
+     window looks the same. */
   .table-wrap {
     flex: 1;
     overflow-y: auto;
     overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: var(--c-scrollbar-thumb) var(--c-scrollbar-track);
   }
+
+  .table-wrap::-webkit-scrollbar          { width: 8px; }
+  .table-wrap::-webkit-scrollbar-track    { background: var(--c-scrollbar-track); }
+  .table-wrap::-webkit-scrollbar-thumb    { background: var(--c-scrollbar-thumb); border-radius: 4px; }
 
   table {
     width: 100%;
